@@ -1,0 +1,49 @@
+.user{
+    width: 180px;
+    border: none;
+    height: 280px;
+    box-shadow: 0 10px 10px rgba(20,20,20,0.5);
+    display: inline-block;
+    margin-right: 20px;
+}
+p,.Add{
+    font-family: Arial;
+    padding-left: 10px;
+    padding-right: 10px;
+    font-size: 15px;
+}
+.name{
+    font-weight: bold;
+    margin-top: 5px;
+    margin-bottom: 0;
+}
+.mutual{
+    color: gray;
+    margin-top: 5px;
+    display: inline-block;
+}
+.Add{
+    background-color: rgb(24,119,242);
+    color: white;
+    border: none;
+    border-radius: 3px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-left: 12px;
+    padding-right: 12px;
+    margin-left: 10px;
+    cursor: pointer;
+}
+.image{
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+}
+.mutual-picture{
+    width: 25px;
+    height: 25px;
+    border-radius: 90px;
+    object-fit: cover;
+    vertical-align: middle;
+    margin-left: 10px;
+}
